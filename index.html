@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSecure Downloads</title>
+  <meta name="description" content="CyberSecure Downloads - monitored cybersecurity file downloads with notification support." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Cyber<span class="accent">Secure</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#downloads" class="nav-link">Downloads</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Cybersecurity Downloads with Instant Alerts</h1>
+          <p>Download cybersecurity resources and automatically notify the administrator when a file is downloaded.</p>
+          <div class="hero-actions">
+            <a href="#downloads" class="btn btn-primary">View Downloads</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">ABOUT</span>
+          <h2 class="section-title">Monitored download delivery</h2>
+          <p class="section-subtitle">A simple website for cybersecurity downloads where each user download triggers an email notification to <strong>velumadhan471@gmail.com</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="downloads" id="downloads">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">DOWNLOADS</span>
+          <h2 class="section-title">Available Resources</h2>
+          <p class="section-subtitle">Click a download button below. A notification email is sent for every download, and the email contains a direct file link.</p>
+        </div>
+
+        <div class="downloads-grid">
+          <div class="download-card">
+            <h3>Cybersecurity Fundamentals Guide</h3>
+            <p>PDF guide for cybersecurity basics and advanced concepts.</p>
+            <button class="btn btn-primary" data-filename="Cybersecurity_Fundamentals_Guide.pdf" data-fileurl="assets/files/Cybersecurity_Fundamentals_Guide.pdf" onclick="handleDownload(this)">Download PDF</button>
+          </div>
+
+          <div class="download-card">
+            <h3>Penetration Testing Toolkit</h3>
+            <p>ZIP package with penetration testing resources and scripts.</p>
+            <button class="btn btn-primary" data-filename="PenTest_Toolkit_v3.2.zip" data-fileurl="assets/files/PenTest_Toolkit_v3.2.zip" onclick="handleDownload(this)">Download ZIP</button>
+          </div>
+
+          <div class="download-card">
+            <h3>Network Security Scanner</h3>
+            <p>Setup package for a network security scanner tool.</p>
+            <button class="btn btn-primary" data-filename="NetworkSecurityScanner_Setup.exe" data-fileurl="assets/files/NetworkSecurityScanner_Setup.exe" onclick="handleDownload(this)">Download EXE</button>
+          </div>
+
+          <div class="download-card">
+            <h3>Security Audit Checklist</h3>
+            <p>Printable checklist for security audits and compliance reviews.</p>
+            <button class="btn btn-primary" data-filename="Security_Audit_Checklist_2025.pdf" data-fileurl="assets/files/Security_Audit_Checklist_2025.pdf" onclick="handleDownload(this)">Download Checklist</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">CONTACT</span>
+          <h2 class="section-title">Need help?</h2>
+          <p class="section-subtitle">Reach out for support or questions about downloads and security resources.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4>Email</h4>
+            <p>ifounizspvt@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <h4>Support</h4>
+            <p>Available 24/7 for cybersecurity inquiries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 CyberSecure. Every file download sends a monitored notification email to <strong>Strokeyefx@gmail.com</strong>.</p>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <div class="modal-overlay" id="downloadModal">
+    <div class="modal-box">
+      <div class="modal-icon">📧</div>
+      <h3>Download Started</h3>
+      <p id="modalMessage">We are sending a notification for your download.</p>
+      <div class="modal-detail" id="modalDetail"></div>
+      <button class="btn btn-primary" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
